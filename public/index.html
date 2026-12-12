@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AK KHOSA MALL global marketplace">
+    <title>AK KHOSA MALL</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">AK KHOSA MALL</a>
+      <nav aria-label="Main navigation">
+        <button id="language-toggle" type="button" aria-label="Switch language">اردو</button>
+        <a href="/#cart" data-en="Cart" data-ur="ٹوکری">Cart</a>
+        <a href="/#account" data-en="Account" data-ur="اکاؤنٹ">Account</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1 data-en="Shop from around the world" data-ur="دنیا بھر سے خریداری کریں">Shop from around the world</h1>
+        <p data-en="Discover products from independent sellers." data-ur="آزاد فروخت کنندگان کی مصنوعات دریافت کریں۔">Discover products from independent sellers.</p>
+        <form id="search-form" role="search">
+          <label class="sr-only" for="search" data-en="Search products" data-ur="مصنوعات تلاش کریں">Search products</label>
+          <input id="search" name="q" type="search" maxlength="120" placeholder="Search products" data-en-placeholder="Search products" data-ur-placeholder="مصنوعات تلاش کریں">
+          <button type="submit" data-en="Search" data-ur="تلاش">Search</button>
+        </form>
+      </section>
+      <section aria-labelledby="results-heading">
+        <div class="section-heading">
+          <h2 id="results-heading" data-en="Products" data-ur="مصنوعات">Products</h2>
+          <label for="sort" data-en="Sort" data-ur="ترتیب">Sort</label>
+          <select id="sort">
+            <option value="newest" data-en="Newest" data-ur="تازہ ترین">Newest</option>
+            <option value="price_asc" data-en="Price: low to high" data-ur="قیمت: کم سے زیادہ">Price: low to high</option>
+            <option value="price_desc" data-en="Price: high to low" data-ur="قیمت: زیادہ سے کم">Price: high to low</option>
+          </select>
+        </div>
+        <p id="status" role="status" aria-live="polite"></p>
+        <div id="products" class="product-grid"></div>
+      </section>
+    </main>
+    <footer><span>AK KHOSA MALL</span><span>Prices shown in USD</span></footer>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
